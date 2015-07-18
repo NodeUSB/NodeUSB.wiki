@@ -13,7 +13,7 @@
 Download App from here:
 https://play.google.com/store/apps/details?id=com.nodeusb
 
-### Using Web App  
+### Using Web App 
 http://setup.nodeusb.com  
 
 
