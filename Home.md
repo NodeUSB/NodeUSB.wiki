@@ -8,5 +8,5 @@ Here you will find the information on how to use NodeUSB.
 
 [How to set up WiFi?](https://github.com/NodeUSB/NodeUSB/wiki/How-to-set-up-WiFi%3F)
 
-[Blink LED using USB power switch(and PWM)](https://github.com/NodeUSB/NodeUSB/wiki/Blink-LED-and-use-PWM)
+[Blink LED using USB power switch (and PWM)](https://github.com/NodeUSB/NodeUSB/wiki/Blink-LED-and-use-PWM)
 
