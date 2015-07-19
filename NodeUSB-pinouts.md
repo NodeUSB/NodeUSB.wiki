@@ -1,7 +1,7 @@
 NodeUSB V1 have 2 USB female connectors: J2 and J3
 
 If you point NodeUSB to left like this picture, J2 is the top one, J3 is the bottom one:
-![](https://lh3.googleusercontent.com/nadIn7Yi4UZQqHP0unZgiBpaeeBeSNAuNQ0RiYrY52U=w2020-h884-no)
+[![](https://lh3.googleusercontent.com/nadIn7Yi4UZQqHP0unZgiBpaeeBeSNAuNQ0RiYrY52U=w2020-h884-no)](https://lh3.googleusercontent.com/nadIn7Yi4UZQqHP0unZgiBpaeeBeSNAuNQ0RiYrY52U=w2020-h884-no)
 
 **J2 pins: GND, GPIO0, GPIO2, VCC-Out(Controlled by GPIO4)**
 
