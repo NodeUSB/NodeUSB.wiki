@@ -2,7 +2,7 @@ NodeUSB V1 has the ability to switch power output on the USB connector J2 (If yo
 
 The USB power switch is controlled by GPIO4. ( NodeMCU firmware, index 2 )
 
-**The USB power switch has rating of 3A, so you can use it to turn on/off LED bulb**
+**The USB power switch has rating of 3A (AO6604 IC), so you can use it to turn on/off LED bulb**
 
 To test blink LED and PWM, plug a LED light or LED bulb into J2 USB like that:
 
