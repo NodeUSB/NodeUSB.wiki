@@ -1,6 +1,13 @@
 Welcome to the NodeUSB wiki!
 
-Here you will find the information on how to use NodeUSB.
+NodeUSB is a **useful** platform for the Internet of Things.
+NodeUSB V1 is based on ESP8266 WiFi SoC.
+We recommend using [NodeMCU firmware](https://github.com/nodemcu/nodemcu-firmware) , we are also contributing our source codes (433MHz RC switch, etc) to NodeMCU project.
+
+You can also use Arduino firmware or Sming.
+
+
+###Here you will find the information on how to use NodeUSB.###
 
 [NodeUSB pinouts](https://github.com/NodeUSB/NodeUSB/wiki/NodeUSB-pinouts)
 
@@ -10,3 +17,9 @@ Here you will find the information on how to use NodeUSB.
 
 [Blink LED using USB power switch (and PWM)](https://github.com/NodeUSB/NodeUSB/wiki/Blink-LED-and-use-PWM)
 
+[Read I2C based Sensors](https://github.com/NodeUSB/NodeUSB/wiki/Read-Sensors-using-I2C)
+
+[Use OLED](https://github.com/NodeUSB/NodeUSB/wiki/Use-OLED-node)
+
+###NodeMCU Lua code examples###
+[Click here for Lua code examples](https://github.com/NodeUSB/lua-examples/tree/master/codes)
