@@ -2,7 +2,7 @@ Welcome to the NodeUSB wiki!
 
 Here you will find the information on how to use NodeUSB.
 
-[NodeUSB pinouts]https://github.com/NodeUSB/NodeUSB/wiki/NodeUSB-pinouts
+[NodeUSB pinouts](https://github.com/NodeUSB/NodeUSB/wiki/NodeUSB-pinouts)
 
 [How to use debugger/flasher?](https://github.com/NodeUSB/NodeUSB/wiki/How-to-use-debugger-flasher%3F)
 
