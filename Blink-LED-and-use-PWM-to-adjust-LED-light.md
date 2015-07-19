@@ -4,7 +4,7 @@ The USB power switch is controlled by GPIO4. ( NodeMCU firmware, index 2 )
 
 **The USB power switch has rating of 3A, so you can use it to turn on/off LED bulb**
 
-To test blink LED and PWM, plug a LED light into J2 USB like that:
+To test blink LED and PWM, plug a LED light or LED bulb into J2 USB like that:
 
 ![](https://lh3.googleusercontent.com/xhHjU2Xz2EOodlsgy7Y3i-eM1coRXq7gA9WK9WbrvNs=w2020-h1137-no)
 
