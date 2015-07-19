@@ -14,4 +14,4 @@ The USB power switch is controlled by GPIO4, rating of 20V, 2A (AO6604 IC)
 
 
 For other pins on the main board, see this picture:
-[{% img center $url%}](https://lh3.googleusercontent.com/lBNv594BbeKiXgDxjEl9HYj8zPl0-2gQr5si-gKmOwU=w1547-h964-no)
+[{% img center https://lh3.googleusercontent.com/lBNv594BbeKiXgDxjEl9HYj8zPl0-2gQr5si-gKmOwU=w1547-h964-no%}](https://lh3.googleusercontent.com/lBNv594BbeKiXgDxjEl9HYj8zPl0-2gQr5si-gKmOwU=w1547-h964-no)
