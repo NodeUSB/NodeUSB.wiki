@@ -14,8 +14,7 @@ Download App from here:
 https://play.google.com/store/apps/details?id=com.nodeusb
 
 ### Using Web App 
-http://setup.nodeusb.com  
-
+Coming soon.
 
 NodeUSB will automatically run Web IDE script after connected to WiFi.
 The IP address should show up on this page (If not, please try setup again):
