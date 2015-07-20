@@ -37,3 +37,13 @@ You can use 90 degree 2.54mm to plug into pins marked as J2, and use jumper to c
 
 ## Use other USB-UART adapters, FTDI, CP210x , BlueTooth etc.
 You can I shape expansion PCB or L shape expansion PCB to make a debugger/flasher yourself.
+
+## Notes for Yosemite (Mac OS X 10.10.x)
+In Yosemite, the signing method for kernel drivers has changed, and the current drivers will not be able to run, normally. However, [there is a workaround](http://www.bite-code.com/2015/01/19/ch340g-usb-arduino-clones-on-osx-yosemite/).
+
+1. Download the [Mac WCH340G driver](http://www.wch.cn/download/CH341SER_MAC_ZIP.html)
+2. Unzip, open the package, and run the installer
+3. In a terminal window, execute this command: `sudo nvram boot-args="kext-dev-mode=1"`
+4. Reboot
+
+The command above will enable developer mode for kernel extensions, which allows unsigned drivers to run.
