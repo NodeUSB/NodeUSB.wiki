@@ -6,7 +6,7 @@ Add your NodeUSB core by mac address or by follow the set up procedure.
 
 Use IDE to upload [postrun.lua](https://github.com/NodeUSB/lua-examples/blob/master/codes/postrun.lua) to NodeUSB, compile to postrun.lc after uploaded the script.
 
-### Using USB Power supply ### 
+### Using USB Power supply
 
 Upload [init-power.lua](https://github.com/NodeUSB/lua-examples/blob/master/codes/init-power.lua) to NodeUSB.
 Use Access token to replace pKey, for example, if you Access token is: 68b238b85b97455abba1d9ccea069033 , change the code to:
