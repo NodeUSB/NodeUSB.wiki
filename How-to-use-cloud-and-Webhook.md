@@ -76,7 +76,7 @@ Now when you click push of the ON Code, LED will be turned ON. If you click push
 ### Power NodeUSB using Battery and Solar panel
 
 If you use battery to power NodeUSB, make sure add deep sleep code and select it in 'Default response code'. 
-All you need is one line of code, node.dsleep(60000000) is deep sleep one minute: 60,000,000 , if you want to deep sleep 3 minutes after even post data and run, use node.dsleep(180000000).
+All you need is one line of code, node.dsleep(60000000) is deep sleep one minute: 60,000,000 us, if you want to deep sleep 3 minutes after every post data and run, use node.dsleep(180000000).
 
 **Note: If NodeUSB in deep sleep, the code your pushed would not run until it wakes up**
 
