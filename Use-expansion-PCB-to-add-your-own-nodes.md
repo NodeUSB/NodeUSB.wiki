@@ -34,6 +34,7 @@ Plug the module into the 2.54mm female header, and put into the bottom part of t
 
 Last step, put the top part of the enclosure, and apply pressure to close the gap.
 
+![(https://lh3.googleusercontent.com/l_58kpx7RQX7OsHVoL3tMnm2IjmVXax3W06FA7Bcbw=w1564-h744-no)](https://lh3.googleusercontent.com/l_58kpx7RQX7OsHVoL3tMnm2IjmVXax3W06FA7Bcbw=w1564-h744-no)
+
 **Please plug bmp180+si7021 module to J3 only! The module is 3.3V only**
 
-Now you can upload the Lua code and use it!
