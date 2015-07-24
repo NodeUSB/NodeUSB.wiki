@@ -7,7 +7,7 @@ We recommend using [NodeMCU firmware](https://github.com/nodemcu/nodemcu-firmwar
 You can also use Arduino firmware or Sming.
 
 
-###Here you will find the information on how to use NodeUSB.###
+**Here you will find the information on how to use NodeUSB.**
 
 [NodeUSB pinouts](https://github.com/NodeUSB/NodeUSB/wiki/NodeUSB-pinouts)
 
@@ -21,5 +21,9 @@ You can also use Arduino firmware or Sming.
 
 [Use OLED](https://github.com/NodeUSB/NodeUSB/wiki/Use-OLED-node)
 
-###NodeMCU Lua code examples###
+[Use expansion PCB to add your own nodes/modules](https://github.com/NodeUSB/NodeUSB/wiki/Use-expansion-PCB-to-add-your-own-nodes)
+
+[BMP180 SI7012 and other nodes](https://github.com/NodeUSB/NodeUSB/wiki/BMP180-SI7012-and-other-nodes)
+
+###NodeUSB Lua code examples###
 [Click here for Lua code examples](https://github.com/NodeUSB/lua-examples/tree/master/codes)
