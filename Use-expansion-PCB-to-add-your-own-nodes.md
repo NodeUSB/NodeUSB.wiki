@@ -1,6 +1,13 @@
 NodeUSB have 2 different Universal expansion PCB to enable you add new nodes from existing Arduino modules.
 L-Shape is good for J2 USB female socket, I-Shape is good for both sides.
 
+L-Shape (GND=GND, GPIO0=D- , GPIO2=D+, VCC is controlled by GPIO4 ) :
+[![](https://lh3.googleusercontent.com/hnIWvMngGQhCXFz6JehXJ9FThoNeAKVOT-76WxjZ-A=w1411-h543-no)](https://lh3.googleusercontent.com/hnIWvMngGQhCXFz6JehXJ9FThoNeAKVOT-76WxjZ-A=w1411-h543-no)
+
+I-Shape (If plug into J2, GND=GND, GPIO0=D- , GPIO2=D+, VCC is controlled by GPIO4, if plug into J3, GND=GND, GPIO13=D- , GPIO12=D+, GPIO14=VCC):
+[![](https://lh3.googleusercontent.com/m8eMK_NLbvmt1T8Fbk7qxPGvEPNScpj3Ax4CDZMxBw=w1902-h830-no)](https://lh3.googleusercontent.com/m8eMK_NLbvmt1T8Fbk7qxPGvEPNScpj3Ax4CDZMxBw=w1902-h830-no)
+
+
 ##How to use L-Shape and I-Shape Universal PCBs##
 
 ###L-Shape PCB###
