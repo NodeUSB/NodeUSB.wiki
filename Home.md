@@ -28,3 +28,7 @@ You can also use Arduino firmware or Sming.
 
 ###NodeUSB Lua code examples###
 [Click here for Lua code examples](https://github.com/NodeUSB/lua-examples/tree/master/codes)
+
+## User contributions ##
+[Startup blinking LED guide from one of our awesome backers: Fredrik Norling](http://www.xpagedeveloper.com/iot/nodeusb/nodeusb-the-startup-blinking-lights)
+
