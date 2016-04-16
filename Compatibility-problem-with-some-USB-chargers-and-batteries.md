@@ -1,4 +1,4 @@
-There is a known issue NodeUSB does not work with some USB power chargers.
+There is a known issue NodeUSB does not work with some USB chargers and batteries.
 The problem is finally solved.
 Some some USB power chargers, batteries short the D+, D- pins, when NodeUSB boot, it will output some initial information, and because D+, D- connected, the output will feed into the input, and cause NodeMCU panic and reboot. It is a endless boot, panic, reboot cycle.
 
